@@ -7,6 +7,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harrys-byte/LeetCode_Solves/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -15,4 +16,16 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harrys-byte/LeetCode_Solves/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
