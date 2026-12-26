@@ -9,6 +9,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harrys-byte/LeetCode_Solves/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/harrys-byte/LeetCode_Solves/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3842-toggle-light-bulbs](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,6 +48,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/harrys-byte/LeetCode_Solves/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -55,6 +57,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -80,4 +83,8 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/harrys-byte/LeetCode_Solves/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
