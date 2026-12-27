@@ -21,6 +21,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harrys-byte/LeetCode_Solves/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/harrys-byte/LeetCode_Solves/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -67,6 +68,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 | ------- |
 | [0319-bulb-switcher](https://github.com/harrys-byte/LeetCode_Solves/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/harrys-byte/LeetCode_Solves/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -87,4 +89,5 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
