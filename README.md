@@ -10,6 +10,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 | [2104-sum-of-subarray-ranges](https://github.com/harrys-byte/LeetCode_Solves/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3842-toggle-light-bulbs](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ Grinding algorithms, solving problems, and building consistency. Welcome to my L
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harrys-byte/LeetCode_Solves/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
 | ------- |
